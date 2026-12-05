@@ -1,6 +1,6 @@
 import fs from "fs";
 
-import colors from "./colors";
+import colors from "../colors";
 
 const tryPattern = (pattern: string, barcode: string) => {
   for (let i = 0; i <= barcode.length / pattern.length; i++) {
@@ -52,14 +52,14 @@ const countBarcodeInstructions = (barcodes: string[]) => {
   return instructionCount;
 };
 
-// if (import.meta.main) {
-console.log("PROBLEM 4.1");
-const barcodes: string[] = fs
-  .readFileSync("four.txt", "utf8")
-  .split(/\r?\n/)
-  .filter((line) => line.trim() !== "");
+if (import.meta.main) {
+  console.log("PROBLEM 4.1");
+  const barcodes: string[] = fs
+    .readFileSync("four.txt", "utf8")
+    .split(/\r?\n/)
+    .filter((line) => line.trim() !== "");
 
-const count = countBarcodeInstructions(barcodes);
-console.log(count);
-// }
+  const count = countBarcodeInstructions(barcodes);
+  console.log(count);
+}
 export { tryPattern, tryWildcardPattern };

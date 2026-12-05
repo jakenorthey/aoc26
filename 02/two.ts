@@ -1,10 +1,7 @@
 import fs from "fs";
+import waypoints from "../colors";
 
 const route = fs.readFileSync("two.txt", "utf8");
-
-console.log(route);
-
-const waypoints = "roygbv";
 
 const runRobot = (route: string) => {
   let curWaypoint = "r";
