@@ -85,4 +85,4 @@ if (import.meta.main) {
   assert.strictEqual(lightGraph.size, 1);
   console.log(lightGraph.keys().next().value);
 }
-export { parseNode, LightNode };
+export { parseNode, LightNode, buildGraph, findLights };
