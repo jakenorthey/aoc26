@@ -1,5 +1,5 @@
 import fs from "fs";
-import { default as countSquares } from "./three";
+import { default as countSquares } from "./three.ts";
 
 const isRotatedSquare = (
   mapLines: string[],

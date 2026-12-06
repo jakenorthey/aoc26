@@ -1,5 +1,5 @@
 import fs from "fs";
-import waypoints from "../colors";
+import waypoints from "../colors.ts";
 
 const route = fs.readFileSync("two.txt", "utf8");
 

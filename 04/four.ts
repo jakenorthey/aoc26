@@ -1,6 +1,6 @@
 import fs from "fs";
 
-import colors from "../colors";
+import colors from "../colors.ts";
 
 const tryPattern = (pattern: string, barcode: string) => {
   for (let i = 0; i <= barcode.length / pattern.length; i++) {

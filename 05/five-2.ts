@@ -1,6 +1,6 @@
 import path from "path";
 import fs from "fs";
-import { buildCalculator, KeyFunc } from "./five.js";
+import { buildCalculator, KeyFunc } from "./five.ts";
 
 const decorateCalculator = (
   calculator: KeyFunc[],

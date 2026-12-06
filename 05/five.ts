@@ -92,4 +92,4 @@ if (import.meta.main) {
   console.log(sum);
 }
 
-export { parseKey, buildCalculator };
+export { parseKey, buildCalculator, KeyFunc };
