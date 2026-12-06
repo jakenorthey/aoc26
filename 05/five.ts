@@ -78,7 +78,7 @@ const pressButtons = (calculator: KeyFunc[], set: Set<number>) => {
 };
 
 if (import.meta.main) {
-  console.log("PROBLEM 05.2");
+  console.log("PROBLEM 05.1");
   const keys: string[] = fs
     .readFileSync(path.resolve(import.meta.dirname, "five.txt"), "utf8")
     .split(" ");
@@ -92,4 +92,4 @@ if (import.meta.main) {
   console.log(sum);
 }
 
-export { parseKey };
+export { parseKey, buildCalculator };
